@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Gonzalo",
+    "role": "Desarrollador Full-Stack",
+    "description": "Construyo experiencias digitales excepcionales en la intersección del diseño y la ingeniería. Enfocado en crear aplicaciones web de alto rendimiento, accesibles y visualmente impactantes.",
+    "cta_projects": "Ver Proyectos",
+    "cta_contact": "Contáctame"
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "subtitle": "Conóceme",
+    "bio_1": "Soy un Desarrollador Full-Stack apasionado con un profundo amor por construir productos digitales que marcan la diferencia. Con experiencia en todo el ciclo de desarrollo, llevo ideas desde el concepto hasta el despliegue.",
+    "bio_2": "Mi enfoque combina arquitectura limpia en el backend con interfaces pixel-perfect en el frontend. Constantemente exploro nuevas tecnologías y mejores prácticas para entregar resultados excepcionales.",
+    "bio_3": "Cuando no estoy programando, me encontrarás contribuyendo a proyectos open-source, escribiendo artículos técnicos o explorando lo último en tecnologías web."
+  },
+  "skills": {
+    "title": "Habilidades y Tecnologías",
+    "subtitle": "Mi kit de herramientas técnico",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "devops": "DevOps y Cloud",
+    "tools": "Herramientas y Otros"
+  },
+  "projects": {
+    "title": "Proyectos Destacados",
+    "subtitle": "Algunas cosas que he construido",
+    "view_code": "Código Fuente",
+    "view_live": "Demo en Vivo"
+  },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "Mi trayectoria profesional",
+    "present": "Presente"
+  },
+  "contact": {
+    "title": "Conectemos",
+    "subtitle": "¿Tienes un proyecto en mente?",
+    "terminal_greeting": "Bienvenido a mi terminal. Escribe 'help' para ver los comandos disponibles.",
+    "help_text": "Comandos disponibles:\n  hello    — Saluda y preséntate\n  project  — Cuéntame sobre tu proyecto\n  social   — Obtén mis redes sociales\n  email    — Envíame un correo\n  clear    — Limpiar terminal",
+    "hello_response": "¡Hola! 👋 Encantado de conocerte. Siempre estoy abierto a discutir nuevos proyectos, ideas creativas u oportunidades para ser parte de tu visión.",
+    "project_response": "¡Genial! La mejor forma de contactarme es por email. ¡Hablemos sobre lo que estás construyendo!",
+    "social_response": "Aquí están mis redes:",
+    "email_response": "Puedes contactarme en:",
+    "unknown_command": "Comando no encontrado. Escribe 'help' para ver los comandos disponibles.",
+    "placeholder": "Escribe un comando..."
+  },
+  "footer": {
+    "built_with": "Construido con",
+    "and": "y",
+    "rights": "Todos los derechos reservados."
+  }
+}

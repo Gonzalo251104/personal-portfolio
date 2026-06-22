@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Gonzalo",
+    "role": "Full-Stack Developer",
+    "description": "I build exceptional digital experiences that live at the intersection of design and engineering. Focused on creating performant, accessible, and visually stunning web applications.",
+    "cta_projects": "View Projects",
+    "cta_contact": "Get in Touch"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Get to know me",
+    "bio_1": "I'm a passionate Full-Stack Developer with a deep love for building digital products that make a difference. With experience across the entire development lifecycle, I bring ideas from concept to deployment.",
+    "bio_2": "My approach combines clean architecture on the backend with pixel-perfect interfaces on the frontend. I'm constantly exploring new technologies and best practices to deliver exceptional results.",
+    "bio_3": "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or exploring the latest in web technologies."
+  },
+  "skills": {
+    "title": "Skills & Technologies",
+    "subtitle": "My technical toolkit",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "devops": "DevOps & Cloud",
+    "tools": "Tools & Others"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Some things I've built",
+    "view_code": "Source Code",
+    "view_live": "Live Demo"
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey",
+    "present": "Present"
+  },
+  "contact": {
+    "title": "Let's Connect",
+    "subtitle": "Got a project in mind?",
+    "terminal_greeting": "Welcome to my terminal. Type 'help' for available commands.",
+    "help_text": "Available commands:\n  hello    — Say hi and introduce yourself\n  project  — Tell me about your project\n  social   — Get my social links\n  email    — Send me an email\n  clear    — Clear terminal",
+    "hello_response": "Hey there! 👋 Nice to meet you. I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.",
+    "project_response": "Awesome! The best way to reach me is via email. Let's talk about what you're building!",
+    "social_response": "Here are my socials:",
+    "email_response": "You can reach me at:",
+    "unknown_command": "Command not found. Type 'help' for available commands.",
+    "placeholder": "Type a command..."
+  },
+  "footer": {
+    "built_with": "Built with",
+    "and": "and",
+    "rights": "All rights reserved."
+  }
+}
