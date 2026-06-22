@@ -19,7 +19,10 @@
     "subtitle": "Get to know me",
     "bio_1": "I'm a passionate Full-Stack Developer with a deep love for building digital products that make a difference. With experience across the entire development lifecycle, I bring ideas from concept to deployment.",
     "bio_2": "My approach combines clean architecture on the backend with pixel-perfect interfaces on the frontend. I'm constantly exploring new technologies and best practices to deliver exceptional results.",
-    "bio_3": "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or exploring the latest in web technologies."
+    "bio_3": "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or exploring the latest in web technologies.",
+    "stat_experience": "Years Experience",
+    "stat_projects": "Projects Completed",
+    "stat_skills": "Technologies"
   },
   "skills": {
     "title": "Skills & Technologies",

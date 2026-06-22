@@ -1,0 +1,138 @@
+.contact {
+  position: relative;
+}
+
+.terminalWrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card),
+    0 0 60px -15px rgba(99, 102, 241, 0.15);
+}
+
+.terminalHeader {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.terminalDots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot[data-color='red'] {
+  background: #ff5f57;
+}
+
+.dot[data-color='yellow'] {
+  background: #febc2e;
+}
+
+.dot[data-color='green'] {
+  background: #28c840;
+}
+
+.terminalTitle {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.terminalSpacer {
+  width: 52px;
+}
+
+.terminalBody {
+  background: var(--bg-secondary);
+  padding: 1.5rem;
+  min-height: 350px;
+  max-height: 450px;
+  overflow-y: auto;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  cursor: text;
+}
+
+.line {
+  margin-bottom: 0.3rem;
+}
+
+.system {
+  color: var(--accent-primary);
+}
+
+.input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  caret-color: var(--accent-primary);
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+.inputLine {
+  display: flex;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.prompt {
+  color: var(--accent-secondary);
+  font-weight: 700;
+  margin-right: 0.5rem;
+  user-select: none;
+}
+
+.output {
+  color: var(--text-secondary);
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.3rem;
+  margin-left: 1rem;
+}
+
+.terminalLink {
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.terminalLink:hover {
+  color: var(--accent-tertiary);
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .terminalBody {
+    padding: 1rem;
+    min-height: 300px;
+  }
+}
