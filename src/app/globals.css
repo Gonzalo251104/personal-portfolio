@@ -40,6 +40,7 @@
 
   --glass-bg: rgba(255, 255, 255, 0.05);
   --glass-border: rgba(255, 255, 255, 0.1);
+  --bg-nav-scrolled: rgba(10, 10, 15, 0.85);
 
   /* Typography */
   --font-sans: var(--font-sans, "Inter", "Segoe UI", sans-serif);
@@ -105,6 +106,7 @@
 
   --glass-bg: rgba(255, 255, 255, 0.7);
   --glass-border: rgba(0, 0, 0, 0.08);
+  --bg-nav-scrolled: rgba(250, 250, 250, 0.85);
 }
 
 /* ═══════════════════════════════════════════

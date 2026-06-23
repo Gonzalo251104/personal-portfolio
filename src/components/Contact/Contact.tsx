@@ -137,7 +137,7 @@ export function Contact() {
             </div>
             <div className={styles.terminalTitle}>
               <Terminal size={14} />
-              <span>gonzalo@portfolio:~</span>
+              <span>ggonzalone@portfolio:~</span>
             </div>
             <div className={styles.terminalSpacer} />
           </div>

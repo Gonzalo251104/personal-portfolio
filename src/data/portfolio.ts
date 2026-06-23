@@ -1,5 +1,6 @@
 export const personalInfo = {
-  name: 'Gonzalo',
+  name: 'Gonzalo Carhuancote',
+  nickname: 'GGonzalone',
   role: 'Full-Stack Developer',
   email: 'gonzalo@example.com',
   location: 'San José, Costa Rica',

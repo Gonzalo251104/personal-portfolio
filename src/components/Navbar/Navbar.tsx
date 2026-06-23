@@ -77,7 +77,7 @@ export function Navbar() {
           <div className={styles.actions}>
             <button
               onClick={switchLocale}
-              className={styles.actionBtn}
+              className={styles.langBtn}
               aria-label="Switch language"
             >
               <Globe size={18} />
@@ -98,7 +98,7 @@ export function Navbar() {
         <div className={styles.mobileActions}>
           <button
             onClick={switchLocale}
-            className={styles.actionBtn}
+            className={styles.langBtn}
             aria-label="Switch language"
           >
             <Globe size={18} />

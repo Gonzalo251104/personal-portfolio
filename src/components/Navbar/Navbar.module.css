@@ -4,7 +4,7 @@
   left: 0;
   width: 100%;
   height: var(--nav-height);
-  z-index: 1000;
+  z-index: 9999;
   display: flex;
   align-items: center;
   background: transparent;
@@ -13,10 +13,11 @@
 }
 
 .scrolled {
-  background: var(--glass-bg);
+  background: var(--bg-nav-scrolled);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
 }
 
 .navContainer {
@@ -101,6 +102,27 @@
 }
 
 .actionBtn:hover {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.langBtn {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0 0.85rem;
+  height: 2.5rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.langBtn:hover {
   border-color: var(--accent-primary);
   color: var(--text-primary);
   background: rgba(255, 255, 255, 0.03);
