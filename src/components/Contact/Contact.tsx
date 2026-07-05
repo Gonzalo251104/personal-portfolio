@@ -7,12 +7,25 @@ import { Terminal } from 'lucide-react';
 import { personalInfo, socialLinks } from '@/data/portfolio';
 import styles from './Contact.module.css';
 
+/**
+ * Represents a single line of text rendered inside the terminal emulator.
+ */
 interface TerminalLine {
+  /** The source or styling type of the line (e.g. user input, system output, or interactive link). */
   type: 'input' | 'output' | 'system' | 'link';
+  /** The text content to display. */
   content: string;
+  /** Optional interactive hyperlinks to render alongside the text. */
   links?: { label: string; url: string }[];
 }
 
+/**
+ * Contact component.
+ * Renders an interactive developer terminal emulator for the contact form, supporting custom commands
+ * (`help`, `hello`, `project`, `social`, `email`, `clear`) to communicate with the owner.
+ *
+ * @returns A JSX element representing the Contact section.
+ */
 export function Contact() {
   const t = useTranslations('contact');
   const [input, setInput] = useState('');

@@ -11,6 +11,14 @@ const itemVariants = {
   show: { opacity: 1, x: 0, transition: { duration: 0.5 } },
 };
 
+/**
+ * Experience component.
+ * Renders a vertical timeline displaying professional experience milestones,
+ * roles, companies, descriptions, and technologies used in each job.
+ * Handles English/Spanish translation for experience details dynamically.
+ *
+ * @returns A JSX element representing the Experience section.
+ */
 export function Experience() {
   const t = useTranslations('experience');
   const locale = useLocale();
