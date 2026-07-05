@@ -1,29 +1,48 @@
+/**
+ * Personal profile details of the developer.
+ */
 export const personalInfo = {
   name: 'Gonzalo Carhuancote',
   nickname: 'GGonzalone',
   role: 'Full-Stack Developer',
-  email: 'gonzalo@example.com',
-  location: 'San José, Costa Rica',
+  email: 'gonzaloacd@outlook.com',
+  location: 'Lima, Perú',
   resumeUrl: '/resume.pdf',
 };
 
+/**
+ * List of social links pointing to external developer profiles.
+ */
 export const socialLinks = [
-  { name: 'GitHub', url: 'https://github.com/ggonzalo', icon: 'Github' },
-  { name: 'LinkedIn', url: 'https://linkedin.com/in/ggonzalo', icon: 'Linkedin' },
-  { name: 'Twitter', url: 'https://twitter.com/ggonzalo', icon: 'Twitter' },
+  { name: 'GitHub', url: 'https://github.com/Gonzalo251104', icon: 'Github' },
+  { name: 'LinkedIn', url: 'https://www.linkedin.com/in/gonzalo-carhuancote-dominguez-9aa00a2aa', icon: 'Linkedin' },
 ];
 
+/**
+ * Represents a single technology skill name and icon.
+ */
 export interface Skill {
+  /** The name of the technology. */
   name: string;
+  /** Optional icon descriptor for rendering custom SVG paths or icon components. */
   icon?: string;
 }
 
+/**
+ * Groups skills together into specific technical categories.
+ */
 export interface SkillCategory {
+  /** The human-readable title of the category. */
   title: string;
+  /** The translation key pointing to localized resources in JSON files. */
   translationKey: string;
+  /** Array of skills within this category. */
   skills: Skill[];
 }
 
+/**
+ * Categorized collection of all core developer skills.
+ */
 export const skillCategories: SkillCategory[] = [
   {
     title: 'Frontend',
@@ -31,12 +50,12 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: 'React' },
       { name: 'Next.js' },
+      { name: 'Vue.js' },
+      { name: 'Angular' },
       { name: 'TypeScript' },
       { name: 'JavaScript' },
       { name: 'HTML5' },
       { name: 'CSS3' },
-      { name: 'Framer Motion' },
-      { name: 'Redux' },
     ],
   },
   {
@@ -45,12 +64,13 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: 'Node.js' },
       { name: 'Express' },
+      { name: 'PHP' },
+      { name: 'Laravel' },
       { name: 'Python' },
+      { name: 'MySQL' },
       { name: 'PostgreSQL' },
       { name: 'MongoDB' },
-      { name: 'GraphQL' },
       { name: 'REST APIs' },
-      { name: 'Prisma' },
     ],
   },
   {
@@ -79,129 +99,149 @@ export const skillCategories: SkillCategory[] = [
   },
 ];
 
+/**
+ * Defines the properties representing a single project entry.
+ */
 export interface Project {
+  /** Unique string identifier for the project. */
   id: string;
+  /** Title of the project. */
   title: string;
+  /** English description of the project. */
   description: string;
+  /** Spanish translation of the project description. */
   descriptionEs: string;
+  /** Path to the project cover image asset. */
   image: string;
+  /** Technologies used in the project. */
   tags: string[];
+  /** External GitHub repository URL. */
   githubUrl: string;
+  /** Live application URL. */
   liveUrl: string;
+  /** Whether the project should be highlighted on the landing page. */
   featured: boolean;
 }
 
+/**
+ * List of featured and secondary developer projects.
+ */
 export const projects: Project[] = [
   {
-    id: 'project-atlas',
-    title: 'Project Atlas',
-    description: 'A real-time collaborative project management platform with kanban boards, team chat, and automated workflow pipelines.',
-    descriptionEs: 'Una plataforma colaborativa de gestión de proyectos en tiempo real con tableros kanban, chat de equipo y pipelines de flujo de trabajo automatizados.',
-    image: '/images/projects/atlas.png',
-    tags: ['React', 'Node.js', 'Socket.io', 'PostgreSQL', 'Docker'],
-    githubUrl: 'https://github.com/ggonzalo/project-atlas',
-    liveUrl: 'https://atlas-app.vercel.app',
+    id: 'platox-website',
+    title: 'PlatoX Website',
+    description: 'A responsive landing page for PlatoX featuring multilingual support (EN/ES) and a modern user interface.',
+    descriptionEs: 'Una página de aterrizaje responsiva para PlatoX con soporte multilingüe (EN/ES) y una interfaz de usuario moderna.',
+    image: '/images/projects/platox-website.png',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
+    githubUrl: 'https://github.com/Gonzalo251104/platox-website',
+    liveUrl: 'https://gonzalo251104.github.io/platox-website/',
     featured: true,
   },
   {
-    id: 'nexus-api',
-    title: 'Nexus API Gateway',
-    description: 'A high-performance API gateway with rate limiting, authentication middleware, request transformation, and comprehensive monitoring dashboards.',
-    descriptionEs: 'Un API gateway de alto rendimiento con limitación de tasa, middleware de autenticación, transformación de solicitudes y dashboards de monitoreo.',
-    image: '/images/projects/nexus.png',
-    tags: ['TypeScript', 'Express', 'Redis', 'GraphQL', 'AWS'],
-    githubUrl: 'https://github.com/ggonzalo/nexus-api',
-    liveUrl: 'https://nexus-api.vercel.app',
+    id: 'platox-api',
+    title: 'PlatoX API',
+    description: 'A mock REST API gateway built for PlatoX using JSON Server and Vercel to simulate backend database operations.',
+    descriptionEs: 'Una API REST simulada construida para PlatoX usando JSON Server y Vercel para simular operaciones de base de datos.',
+    image: '/images/projects/platox-api.png',
+    tags: ['Node.js', 'Express', 'JSON Server', 'Vercel', 'REST API'],
+    githubUrl: 'https://github.com/Gonzalo251104/platox-api',
+    liveUrl: 'https://platox-api.vercel.app',
     featured: true,
   },
   {
-    id: 'pulse-analytics',
-    title: 'Pulse Analytics',
-    description: 'An interactive analytics dashboard with real-time data visualization, custom report generation, and predictive insights powered by ML models.',
-    descriptionEs: 'Un dashboard analítico interactivo con visualización de datos en tiempo real, generación de reportes personalizados e insights predictivos con modelos ML.',
-    image: '/images/projects/pulse.png',
-    tags: ['Next.js', 'Python', 'D3.js', 'TensorFlow', 'MongoDB'],
-    githubUrl: 'https://github.com/ggonzalo/pulse-analytics',
-    liveUrl: 'https://pulse-dash.vercel.app',
+    id: 'ahorrashop',
+    title: 'AhorraShop',
+    description: 'An interactive web application designed to help users track local prices, manage shopping lists, and optimize grocery budgets.',
+    descriptionEs: 'Una aplicación web interactiva diseñada para ayudar a los usuarios a rastrear precios locales, gestionar listas de compras y optimizar presupuestos.',
+    image: '/images/projects/ahorrashop.png',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'Local Storage'],
+    githubUrl: 'https://github.com/Gonzalo251104/AhorraShop',
+    liveUrl: 'https://gonzalo251104.github.io/AhorraShop/',
     featured: true,
   },
   {
-    id: 'echo-messenger',
-    title: 'Echo Messenger',
-    description: 'An end-to-end encrypted messaging application with voice calls, file sharing, and self-destructing messages.',
-    descriptionEs: 'Una aplicación de mensajería con cifrado de extremo a extremo, llamadas de voz, compartir archivos y mensajes autodestructivos.',
-    image: '/images/projects/echo.png',
-    tags: ['React Native', 'Firebase', 'WebRTC', 'Node.js'],
-    githubUrl: 'https://github.com/ggonzalo/echo-messenger',
-    liveUrl: 'https://echo-msg.vercel.app',
+    id: 'game-website',
+    title: 'Retro Game Arena',
+    description: 'A visually rich gaming landing page showcasing retro and modern games with smooth CSS animations and hover effects.',
+    descriptionEs: 'Una página de aterrizaje de juegos visualmente enriquecida que muestra juegos retro y modernos con animaciones CSS fluidas y efectos hover.',
+    image: '/images/projects/game-website.png',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'CSS Grid', 'Animations'],
+    githubUrl: 'https://github.com/Gonzalo251104/game-website',
+    liveUrl: 'https://gonzalo251104.github.io/game-website/',
+    featured: false,
+  },
+  {
+    id: 'todo-list',
+    title: 'Interactive Task Planner',
+    description: 'A clean and modern task management web application featuring custom categories, task prioritization, and local storage state persistence.',
+    descriptionEs: 'Una aplicación web de gestión de tareas limpia y moderna con categorías personalizadas, priorización de tareas y persistencia de estado local.',
+    image: '/images/projects/todo-list.png',
+    tags: ['JavaScript', 'HTML5', 'CSS3', 'Local Storage'],
+    githubUrl: 'https://github.com/Gonzalo251104/todo-list',
+    liveUrl: 'https://gonzalo251104.github.io/todo-list/',
     featured: false,
   },
 ];
 
+/**
+ * Defines the properties representing a professional experience timeline entry.
+ */
 export interface Experience {
+  /** Unique string identifier for the experience entry. */
   id: string;
+  /** Company name. */
   company: string;
+  /** English job title or role. */
   role: string;
+  /** Spanish job title or role. */
   roleEs: string;
+  /** Duration or period of employment. */
   period: string;
+  /** English description of achievements and tasks. */
   description: string[];
+  /** Spanish description of achievements and tasks. */
   descriptionEs: string[];
+  /** Key technologies used during this experience. */
   technologies: string[];
 }
 
+/**
+ * List of professional experience milestones.
+ */
 export const experiences: Experience[] = [
   {
     id: 'exp-1',
-    company: 'TechCorp Solutions',
-    role: 'Senior Full-Stack Developer',
-    roleEs: 'Desarrollador Full-Stack Senior',
-    period: '2023 - Present',
+    company: 'NEONHOUSELED S.A.C.',
+    role: 'Full-Stack Web Developer Intern',
+    roleEs: 'Practicante Preprofesional de Desarrollo Web (Fullstack)',
+    period: 'April 2026 - Present',
     description: [
-      'Led the architecture and development of a microservices-based platform serving 50K+ daily active users.',
-      'Implemented CI/CD pipelines that reduced deployment time by 60% and improved release reliability.',
-      'Mentored a team of 4 junior developers, conducting code reviews and establishing coding standards.',
+      'Focused on front-end and back-end code refactoring, debugging, and web application optimization.',
+      'Worked with technologies such as Laravel, React, JavaScript, and MySQL, utilizing Git for version control and completing team tasks.',
     ],
     descriptionEs: [
-      'Lideré la arquitectura y desarrollo de una plataforma basada en microservicios sirviendo a más de 50K usuarios activos diarios.',
-      'Implementé pipelines CI/CD que redujeron el tiempo de despliegue en un 60% y mejoraron la confiabilidad de los releases.',
-      'Mentoré a un equipo de 4 desarrolladores junior, realizando revisiones de código y estableciendo estándares.',
+      'Enfocado en la refactorización y mejora de código en frontend y backend, realizando debugging y optimización de aplicaciones web.',
+      'Trabajo con tecnologías como Laravel, React, JavaScript y MySQL, utilizando Git para el control de versiones y cumpliendo con tareas asignadas en equipo.',
     ],
-    technologies: ['React', 'Node.js', 'AWS', 'Docker', 'PostgreSQL'],
+    technologies: ['Laravel', 'React', 'JavaScript', 'MySQL', 'Git'],
   },
   {
     id: 'exp-2',
-    company: 'DataFlow Inc.',
-    role: 'Full-Stack Developer',
-    roleEs: 'Desarrollador Full-Stack',
-    period: '2021 - 2023',
+    company: 'Mygaui Gaming S.A.C.',
+    role: 'IT Support Intern (Systems Department)',
+    roleEs: 'Practicante Preprofesional de Soporte Técnico (Área de Sistemas)',
+    period: 'Jan 2026 - Apr 2026',
     description: [
-      'Developed and maintained a data analytics platform processing over 2M events daily.',
-      'Built responsive dashboard interfaces with real-time data visualization using D3.js and WebSockets.',
-      'Optimized database queries resulting in 40% improvement in API response times.',
+      'Provided technical hardware and software support to users, including troubleshooting and incident resolution.',
+      'Managed networks and connectivity (IP, access points, and switches), alongside installation and maintenance of cabling for PCs, IP phones, servers, and biometric systems.',
+      'Configured network devices, provided remote support, and managed inventory of technological equipment.',
     ],
     descriptionEs: [
-      'Desarrollé y mantuve una plataforma de análisis de datos procesando más de 2M de eventos diarios.',
-      'Construí interfaces de dashboard responsivas con visualización de datos en tiempo real usando D3.js y WebSockets.',
-      'Optimicé consultas de base de datos resultando en una mejora del 40% en tiempos de respuesta de API.',
+      'Soporte técnico a usuarios en hardware y software, incluyendo diagnóstico y resolución de incidencias.',
+      'Gestión de redes y conectividad (IP, access points y switches), así como instalación y mantenimiento de cableado para PCs, teléfonos IP, servidores y sistemas biométricos.',
+      'Configuración de dispositivos de red, soporte remoto y gestión de inventario de equipos tecnológicos.',
     ],
-    technologies: ['Vue.js', 'Python', 'MongoDB', 'Redis', 'GraphQL'],
-  },
-  {
-    id: 'exp-3',
-    company: 'WebCraft Studio',
-    role: 'Frontend Developer',
-    roleEs: 'Desarrollador Frontend',
-    period: '2019 - 2021',
-    description: [
-      'Designed and implemented pixel-perfect UIs for 15+ client projects across various industries.',
-      'Introduced component-driven development practices that improved team velocity by 35%.',
-      'Collaborated closely with UX designers to translate Figma prototypes into production-ready interfaces.',
-    ],
-    descriptionEs: [
-      'Diseñé e implementé interfaces pixel-perfect para más de 15 proyectos de clientes en diversas industrias.',
-      'Introduje prácticas de desarrollo basado en componentes que mejoraron la velocidad del equipo en un 35%.',
-      'Colaboré estrechamente con diseñadores UX para traducir prototipos de Figma a interfaces listas para producción.',
-    ],
-    technologies: ['React', 'TypeScript', 'SASS', 'Storybook', 'Jest'],
+    technologies: ['Linux', 'Windows Server', 'Cisco Packet Tracer', 'Networking'],
   },
 ];
