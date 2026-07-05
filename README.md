@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gonzalo Alonso Carhuancote Dominguez — Personal Portfolio
 
-## Getting Started
+A premium, modern, bilingual (English/Spanish), and fully responsive portfolio website designed to showcase projects, skills, and professional experience.
 
-First, run the development server:
+---
 
+## ✨ Features
+
+- **🌐 Bilingual Support (i18n)**: Instant and smooth transition between English and Spanish using `next-intl`.
+- **🌓 Theme Toggle**: Sleek Dark and Light modes using `next-themes` with custom CSS variables.
+- **🖥️ Terminal Contact Form**: An interactive terminal-emulator contact section where visitors can type commands (`help`, `about`, `email`, `clear`, `send`) to send a message.
+- **📄 CV Download**: Easily downloadable PDF resume integrated directly into the Hero section, About section, and responsive Mobile Sidebar.
+- **📱 Fully Responsive Design**: Mobile-first layout with a fluid slide-in navigation sidebar, blurred overlays, and uniform typography scaling using the modern **Outfit** font.
+- **⚙️ Professional Tooling**: Standardized code formatting and git history with **Conventional Commits** enforced via Git Hooks using Husky and Commitlint.
+
+---
+
+## 🛠️ Technology Stack
+
+- **Core**: Next.js 16 (App Router, Static Export), React, TypeScript
+- **Styling**: Vanilla CSS (using CSS Modules for scoped styles)
+- **Animations**: Framer Motion for premium micro-interactions and transitions
+- **Localization**: next-intl
+- **Themes**: next-themes
+- **Icons**: Lucide React
+- **Git Hooks**: Husky & Commitlint
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Ensure you have [Node.js](https://nodejs.org/) installed (v18.x or higher recommended).
+
+### Installation
+
+1. Clone this repository locally.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running Locally
+
+To launch the development server, run:
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+Open [http://localhost:3000](http://localhost:3000) with your browser to view the portfolio.
+
+### Building for Production (Static Export)
+
+To verify TypeScript types, lint guidelines, and export the site as optimized static assets:
+```bash
+npm run build
+```
+The compiled output will be generated inside the `out/` directory, ready to be hosted on static platforms like GitHub Pages, Vercel, or Netlify.
+
+---
+
+## 📂 Project Structure
+
+```
+├── messages/          # Language files (en.json, es.json)
+├── public/            # Static assets (images, resume.pdf)
+└── src/
+    ├── app/           # App router layouts and pages
+    ├── components/    # Reusable UI components (Navbar, Hero, Skills, etc.)
+    └── data/          # Configurable portfolio content (portfolio.ts)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📄 Customizing Your CV (PDF)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Place your CV PDF file inside the `public/` directory and name it `resume.pdf`. 
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+If you prefer a different filename, update the `resumeUrl` property inside `src/data/portfolio.ts`:
+```typescript
+export const personalInfo = {
+  // ... other properties
+  resumeUrl: '/your-custom-filename.pdf',
+};
+```
