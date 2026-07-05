@@ -2,15 +2,25 @@
 
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
+import { Download } from 'lucide-react';
+import Image from 'next/image';
+import { personalInfo } from '@/data/portfolio';
 import styles from './About.module.css';
 
+/**
+ * About component.
+ * Renders the developer's bio summary, descriptive personal story paragraphs,
+ * and key professional metrics/stats (experience, projects completed, technologies).
+ *
+ * @returns A JSX element representing the About section.
+ */
 export function About() {
   const t = useTranslations('about');
 
   const stats = [
-    { number: '3+', label: t('stat_experience') },
-    { number: '15+', label: t('stat_projects') },
-    { number: '10+', label: t('stat_skills') },
+    { number: '1+', label: t('stat_experience') },
+    { number: '10+', label: t('stat_projects') },
+    { number: '15+', label: t('stat_skills') },
   ];
 
   return (
@@ -32,7 +42,14 @@ export function About() {
           >
             <div className={styles.imageFrame}>
               <div className={styles.avatar}>
-                <span>G</span>
+                <Image
+                  src="/profile.png"
+                  alt={personalInfo.name}
+                  className={styles.profileImage}
+                  width={300}
+                  height={300}
+                  unoptimized
+                />
               </div>
             </div>
           </motion.div>
@@ -61,6 +78,19 @@ export function About() {
                   <span className={styles.statLabel}>{stat.label}</span>
                 </div>
               ))}
+            </div>
+
+            {/* CV Button */}
+            <div className={styles.cvWrapper}>
+              <a
+                href={personalInfo.resumeUrl}
+                download
+                className="btnPrimary"
+                style={{ gap: '0.5rem', width: 'fit-content', marginTop: '1.5rem' }}
+              >
+                <Download size={18} />
+                <span>{t('cta_cv')}</span>
+              </a>
             </div>
           </motion.div>
         </div>
