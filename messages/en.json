@@ -4,7 +4,8 @@
     "skills": "Skills",
     "projects": "Projects",
     "experience": "Experience",
-    "contact": "Contact"
+    "contact": "Contact",
+    "cta_cv": "Download CV"
   },
   "hero": {
     "greeting": "Hi, I'm",
@@ -12,17 +13,19 @@
     "role": "Full-Stack Developer",
     "description": "I build exceptional digital experiences that live at the intersection of design and engineering. Focused on creating performant, accessible, and visually stunning web applications.",
     "cta_projects": "View Projects",
-    "cta_contact": "Get in Touch"
+    "cta_contact": "Get in Touch",
+    "cta_cv": "Download CV"
   },
   "about": {
     "title": "About Me",
     "subtitle": "Get to know me",
-    "bio_1": "I'm a passionate Full-Stack Developer with a deep love for building digital products that make a difference. With experience across the entire development lifecycle, I bring ideas from concept to deployment.",
+    "bio_1": "I am a Software Engineering student (8th cycle) at UPC and a passionate Full-Stack Developer with a deep love for building digital products that make a difference. I bring ideas from concept to deployment.",
     "bio_2": "My approach combines clean architecture on the backend with pixel-perfect interfaces on the frontend. I'm constantly exploring new technologies and best practices to deliver exceptional results.",
     "bio_3": "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or exploring the latest in web technologies.",
     "stat_experience": "Years Experience",
     "stat_projects": "Projects Completed",
-    "stat_skills": "Technologies"
+    "stat_skills": "Technologies",
+    "cta_cv": "Download CV"
   },
   "skills": {
     "title": "Skills & Technologies",

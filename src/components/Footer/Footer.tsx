@@ -1,14 +1,13 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { Github, Linkedin, Twitter, Heart, ArrowUp } from 'lucide-react';
+import { Github, Linkedin, Heart, ArrowUp } from 'lucide-react';
 import { personalInfo, socialLinks } from '@/data/portfolio';
 import styles from './Footer.module.css';
 
 const iconMap: Record<string, typeof Github> = {
   Github,
   Linkedin,
-  Twitter,
 };
 
 export function Footer() {

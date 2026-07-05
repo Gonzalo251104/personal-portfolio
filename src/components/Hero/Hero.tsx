@@ -2,7 +2,7 @@
 
 import { motion, Variants } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { Github, Linkedin, Twitter, ChevronDown } from 'lucide-react';
+import { Github, Linkedin, Download, ChevronDown } from 'lucide-react';
 import { personalInfo, socialLinks } from '@/data/portfolio';
 import styles from './Hero.module.css';
 
@@ -19,17 +19,28 @@ const itemVariants: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' } },
 };
 
+/**
+ * Hero component.
+ * Renders the introductory section of the portfolio, featuring custom background gradient orbs,
+ * dynamic greeting animations, and primary Call-To-Action (CTA) buttons (View Projects, Contact, Download CV).
+ *
+ * @returns A JSX element representing the Hero section.
+ */
 export function Hero() {
   const t = useTranslations('hero');
 
+  /**
+   * Helper function to match social network names with their Lucide icon components.
+   *
+   * @param iconName - Name of the social media platform (e.g., "Github", "Linkedin").
+   * @returns Lucide icon component or null.
+   */
   const getIcon = (iconName: string) => {
     switch (iconName.toLowerCase()) {
       case 'github':
         return <Github size={20} />;
       case 'linkedin':
         return <Linkedin size={20} />;
-      case 'twitter':
-        return <Twitter size={20} />;
       default:
         return null;
     }
@@ -70,6 +81,10 @@ export function Hero() {
           <motion.div className={styles.ctas} variants={itemVariants}>
             <a href="#projects" className="btnPrimary">
               {t('cta_projects')}
+            </a>
+            <a href={personalInfo.resumeUrl} download className="btnSecondary" style={{ gap: '0.5rem' }}>
+              <Download size={18} />
+              <span>{t('cta_cv')}</span>
             </a>
             <a href="#contact" className="btnSecondary">
               {t('cta_contact')}

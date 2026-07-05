@@ -4,9 +4,17 @@ import { useState, useEffect } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useRouter, usePathname } from 'next/navigation';
 import { useTheme } from 'next-themes';
-import { Menu, X, Sun, Moon, Globe } from 'lucide-react';
+import { Menu, X, Sun, Moon, Globe, Download, Github, Linkedin } from 'lucide-react';
+import { personalInfo, socialLinks } from '@/data/portfolio';
 import styles from './Navbar.module.css';
 
+/**
+ * Navbar component.
+ * Renders the top navigation header containing the site logo, desktop links,
+ * theme toggler (Dark/Light), language switcher (EN/ES), and a slide-in sidebar panel for mobile views.
+ *
+ * @returns A JSX element representing the global navigation header.
+ */
 export function Navbar() {
   const t = useTranslations('nav');
   const locale = useLocale();
@@ -58,8 +66,8 @@ export function Navbar() {
     <header className={`${styles.navbar} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.navContainer}`}>
         <a href="#" className={styles.logo}>
-          <span className="gradientText">G</span>
-          <span>.dev</span>
+          <span className="gradientText">GG</span>
+          <span>onzalone</span>
         </a>
 
         {/* Desktop Navigation */}
@@ -126,6 +134,22 @@ export function Navbar() {
       {/* Mobile Slide-in Panel */}
       <div className={`${styles.mobilePanel} ${mobileMenuOpen ? styles.open : ''}`}>
         <div className={styles.mobilePanelContent}>
+          <div className={styles.mobileHeader}>
+            <a href="#" className={styles.logo} onClick={() => setMobileMenuOpen(false)}>
+              <span className="gradientText">GG</span>
+              <span>onzalone</span>
+            </a>
+            <button
+              onClick={() => setMobileMenuOpen(false)}
+              className={styles.closeBtn}
+              aria-label="Close menu"
+            >
+              <X size={24} />
+            </button>
+          </div>
+
+          <div className={styles.mobileDivider} />
+
           <ul className={styles.mobileLinks}>
             {navItems.map((item) => (
               <li key={item.href}>
@@ -139,6 +163,38 @@ export function Navbar() {
               </li>
             ))}
           </ul>
+
+          <div className={styles.mobileDivider} />
+
+          <div className={styles.mobileActionsWrapper}>
+            <a
+              href={personalInfo.resumeUrl}
+              download
+              className="btnPrimary"
+              style={{ width: '100%', justifyContent: 'center', gap: '0.5rem', marginTop: '0.5rem' }}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              <Download size={18} />
+              <span>{t('cta_cv')}</span>
+            </a>
+          </div>
+
+          <div className={styles.mobileFooter}>
+            <div className={styles.mobileSocials}>
+              {socialLinks.map((link) => (
+                <a
+                  key={link.name}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.mobileSocialLink}
+                  aria-label={link.name}
+                >
+                  {link.icon === 'Github' ? <Github size={20} /> : <Linkedin size={20} />}
+                </a>
+              ))}
+            </div>
+          </div>
         </div>
         <div
           className={`${styles.overlay} ${mobileMenuOpen ? styles.visible : ''}`}
